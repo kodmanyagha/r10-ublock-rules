@@ -1,0 +1,29 @@
+! r10.net reklam filtreleri
+r10.net##.rootbar
+r10.net##.topbar
+r10.net##[data-cname^="topbar"]
+r10.net##a[rel~="sponsored"]
+r10.net##li:has(> a[rel~="sponsored"])
+r10.net##.ozelKategori_link
+r10.net##a[href*="utm_source=r10" i]:not(.postContent a)
+r10.net##a[href*="ref=r10" i]:not(.postContent a)
+r10.net##.rPanel:has(> .head > :is(.left-close, .right-close))
+r10.net##main > div:has(> .rPanel > .head > :is(.left-close, .right-close))
+r10.net##main[class]:style(padding-left: 0 !important; padding-right: 0 !important)
+r10.net##div:has(> a > img[width="728"][height="91"])
+r10.net##div:has(> div > a > img[width="728"][height="91"])
+r10.net##li:has(> .content > a > img[width="728"][height="91"])
+r10.net##div[data-type]:has(> span > a > img)
+r10.net##li[id^="thread-"]:has(> ol > li > a[href^="http"]:not([href*="r10.net"]))
+r10.net##li.thread:has(span.sponsored)
+r10.net##li.thread:has([data-original-title="Reklam"])
+r10.net##li.thread:has(> ol > li:last-child:has-text(/^\s*-\s*$/))
+r10.net##.threadSponsor
+r10.net###burtiModal
+r10.net##body:has(#burtiModal.in) .modal-backdrop
+r10.net##body:has(#burtiModal.in):style(overflow: auto !important; padding-right: 0 !important)
+r10.net##.headerTop:style(top: 0 !important)
+r10.net##html body:style(padding-top: 0 !important)
+r10.net##html body.fixedHeaderBar.fixedHeaderBarv2:style(padding-top: 88px !important)
+r10.net##.footerSponsors
+r10.net##.cookiePolicy
